@@ -110,13 +110,13 @@ I am creating educational content to help students and aspiring professionals le
 </p>
 
 **Topics Covered:**
-- Python Programming
-- SQL for Data Analytics
-- Power BI Dashboards
-- Machine Learning Algorithms
+- Python Programming for Data Analytics and Data Science
 - Data Cleaning & Exploratory Data Analysis
+- Data Visualization using Matplotlib,Seaborn,Plotly
+- SQL for Data Analytics
+- Power BI and Tableau Dashboards
+- Machine Learning Algorithms
 - Generative AI & LLM Applications
-
 ---
 
 ## 📈 GitHub Statistics
