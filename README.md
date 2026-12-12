@@ -1,16 +1,155 @@
-## Hi there 👋
+# 👋 Hi, I'm Akshay Gujare!
 
-<!--
-**AkshayGujare04/AkshayGujare04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Data Analyst | Data Science Trainer | Machine Learning & Generative AI Enthusiast
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Data+Analytics+%7C+Data+Science;Machine+Learning+%7C+Generative+AI;Turning+Data+into+Insights!" alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/AkshayGujare04">
+    <img src="https://img.shields.io/badge/GitHub-AkshayGujare04-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.youtube.com/@oriondatascience">
+    <img src="https://img.shields.io/badge/YouTube-Orion_Data_Science-red?style=for-the-badge&logo=youtube" />
+  </a>
+  <a href="https://www.instagram.com/orion.datascientist?jplx=eHRyYW0wNnNpcmdp">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/akshaygujare/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a passionate **Data Analyst and Data Science Trainer** with a B.Tech in Information Technology.
+
+I love exploring data, building analytical solutions, developing machine learning models, and creating AI-powered applications.
+
+- 🔭 Exploring Data Analytics, Machine Learning & Generative AI.
+- 🌱 Learning advanced LLMs, RAG, LangChain, LangGraph & AI Agents.
+- 👨‍🏫 Teaching Python, SQL, Power BI, Machine Learning & Generative AI.
+- 📊 Interested in real-world data analytics and end-to-end projects.
+- 🤖 Building intelligent applications using AI and Large Language Models.
+- 🎯 My goal is to make complex technologies easy to understand.
+
+---
+
+## 🛠️ Technical Skills & Technologies
+
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql" />
+</p>
+
+### 📊 Data Analytics & Visualization
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
+
+### 🤖 Machine Learning & AI
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge" />
+</p>
+
+### ⚙️ Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,github,git,streamlit,jupyter" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+</p>
+
+---
+
+## 🚀 Featured Project Categories
+
+| Category | Project Focus |
+|---|---|
+| 📊 Data Analytics | EDA, Data Cleaning, Dashboards |
+| 🐍 Python Projects | Automation, Data Processing |
+| 🗄️ SQL Projects | Queries, Joins, Database Analysis |
+| 🤖 Machine Learning | Regression, Classification, Clustering |
+| 🧠 Generative AI | LLMs, RAG, AI Chatbots, AI Agents |
+| 📈 Power BI | Interactive Business Dashboards |
+
+🔗 **[Explore My GitHub Repositories](https://github.com/AkshayGujare04?tab=repositories)**
+
+---
+
+## 📺 Learn With Me – Orion Data Science
+
+I create educational content to help students and aspiring professionals learn Data Analytics, Data Science, Machine Learning and Generative AI.
+
+<p align="center">
+  <a href="https://www.youtube.com/@oriondatascience">
+    <img src="https://img.shields.io/badge/Subscribe_to_Orion_Data_Science-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+</p>
+
+**Topics Covered:**
+- Python Programming
+- SQL for Data Analytics
+- Power BI Dashboards
+- Machine Learning Algorithms
+- Data Cleaning & Exploratory Data Analysis
+- Generative AI & LLM Applications
+
+---
+
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AkshayGujare04&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshayGujare04&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AkshayGujare04&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🐍 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AkshayGujare04&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with fellow developers, data professionals, learners, and AI enthusiasts.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akshaygujare/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://www.instagram.com/orion.datascientist?jplx=eHRyYW0wNnNpcmdp">
+    <img src="https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram" />
+  </a>
+  <a href="https://www.youtube.com/@oriondatascience">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" />
+  </a>
+</p>
+
+<p align="center">
+  ⭐ <b>If you find my projects useful, don't forget to Star my repositories!</b>
+</p>
+
+<p align="center">
+  <i>"Data is the new oil, but insights are the real treasure."</i>
+</p>
