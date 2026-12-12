@@ -25,7 +25,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Data Analyst and Data Science Trainer** with a B.Tech in Information Technology.
+I'm a passionate **Data Analyst and Data Scientist** with a B.Tech in Information Technology.
 
 I love exploring data, building analytical solutions, developing machine learning models, and creating AI-powered applications.
 
