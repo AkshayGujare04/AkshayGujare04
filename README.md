@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Akshay Gujare !
+# 👋 Hi, I'm Akshay Gujare | IT Engineer !
 
 ### 🚀 Data Analyst | Data Scientist | Machine Learning & Generative AI Enthusiast
 
@@ -37,9 +37,8 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Data Analyst and Data Scientist** with a B.Tech in Information Technology.
-
-I love exploring data, building analytical solutions, developing machine learning models, and creating AI-powered applications.
+I'm a Data Scientist and AI enthusiast passionate about transforming raw data into meaningful insights and building intelligent, data-driven applications.
+With a background in software development and data science, I combine programming, analytical thinking, statistical methods, and machine learning to solve real-world business problems.
 
 - 🔭 Exploring Data Analytics, Machine Learning & Generative AI.
 - 🌱 Learning advanced LLMs, RAG, LangChain, LangGraph & AI Agents.
