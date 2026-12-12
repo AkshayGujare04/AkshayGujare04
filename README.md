@@ -22,6 +22,9 @@
   <a href="https://www.facebook.com/share/19bATy2yMn/">
     <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
+  <a href="https://www.threads.com/@orion.datascientist">
+    <img src="https://img.shields.io/badge/Threads-Follow-000000?style=for-the-badge&logo=threads&logoColor=white" />
+  </a>
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AkshayGujare04&label=PROFILE%20VISITORS&color=00D9FF&style=for-the-badge" alt="Profile Visitors" />
