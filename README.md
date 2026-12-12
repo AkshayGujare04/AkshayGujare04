@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Akshay Gujare!
+# 👋 Hi, I'm Akshay Gujare !
 
 ### 🚀 Data Analyst | Data Scientist | Machine Learning & Generative AI Enthusiast
 
