@@ -61,9 +61,6 @@ I love exploring data, building analytical solutions, developing machine learnin
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge" />
 </p>
 
 ### ⚙️ Tools & Platforms
