@@ -166,6 +166,12 @@ I'm always interested in connecting with fellow developers, data professionals, 
   <a href="https://www.youtube.com/@oriondatascience">
     <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" />
   </a>
+  <a href="https://www.facebook.com/share/19bATy2yMn/">
+    <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.threads.com/@orion.datascientist">
+    <img src="https://img.shields.io/badge/Threads-Follow-000000?style=for-the-badge&logo=threads&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
