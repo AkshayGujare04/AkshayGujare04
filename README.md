@@ -70,7 +70,7 @@ I love exploring data, building analytical solutions, developing machine learnin
 
 ### ⚙️ Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,github,git,streamlit,jupyter" />
+  <img src="https://skillicons.dev/icons?i=vscode,github,git,streamlit,pycharm,jupyter" />
   <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
@@ -79,7 +79,6 @@ I love exploring data, building analytical solutions, developing machine learnin
   <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://skillicons.dev/icons?i=vscode,github,git,pycharm,jupyter" />
 </p>
 
 ---
