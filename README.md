@@ -131,8 +131,14 @@ I am creating educational content to help students and aspiring professionals le
 
 ## 🐍 Contribution Graph
 
+
+<!-- GitHub Contribution Graph -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AkshayGujare04&theme=tokyo-night&hide_border=true" width="100%" />
+  <img
+    src="https://gitshine.com/graph?username=AkshayGujare04&theme=tokyo-night&hide_border=true"
+    width="100%"
+    alt="Akshay Gujare GitHub Contribution Graph"
+  />
 </p>
 
 ---
