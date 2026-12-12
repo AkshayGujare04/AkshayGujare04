@@ -20,6 +20,9 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AkshayGujare04&label=PROFILE%20VISITORS&color=00D9FF&style=for-the-badge" alt="Profile Visitors" />
+</p>
 
 ---
 
