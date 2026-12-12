@@ -87,12 +87,13 @@ I love exploring data, building analytical solutions, developing machine learnin
 |---|---|
 | 📊 Data Analytics | EDA, Data Cleaning, Dashboards |
 | 📈 Matplotlib, Seaborn, Plotly | Charts and Graphs |
+| 📈 Power BI | Interactive Business Dashboards |
+| 📈 Tableau | Interactive Business Dashboards |
 | 🐍 Python Projects | Automation, Data Processing |
 | 🗄️ SQL Projects | Queries, Joins, Database Analysis |
 | 🤖 Machine Learning | Regression, Classification, Clustering |
 | 🧠 Generative AI | LLMs, RAG, AI Chatbots |
-| 📈 Power BI | Interactive Business Dashboards |
-| 📈 Tableau | Interactive Business Dashboards |
+
 
 🔗 **[Explore My GitHub Repositories](https://github.com/AkshayGujare04?tab=repositories)**
 
