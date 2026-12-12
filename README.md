@@ -99,9 +99,9 @@ I love exploring data, building analytical solutions, developing machine learnin
 
 ---
 
-## 📺 Learn With Me – Orion Data Science
+## 📺 Learn With Me – Orion Data Scientist
 
-I create educational content to help students and aspiring professionals learn Data Analytics, Data Science, Machine Learning and Generative AI.
+I am creating educational content to help students and aspiring professionals learn Data Analytics, Data Science, Machine Learning and GenAI.
 
 <p align="center">
   <a href="https://www.youtube.com/@oriondatascience">
