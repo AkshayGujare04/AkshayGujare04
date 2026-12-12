@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Akshay Gujare!
 
-### 🚀 Data Analyst | Data Science Trainer | Machine Learning & Generative AI Enthusiast
+### 🚀 Data Analyst | Data Scientist | Machine Learning & Generative AI Enthusiast
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Data+Analytics+%7C+Data+Science;Machine+Learning+%7C+Generative+AI;Turning+Data+into+Insights!" alt="Typing SVG" />
