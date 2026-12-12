@@ -82,7 +82,7 @@ I love exploring data, building analytical solutions, developing machine learnin
 | 🐍 Python Projects | Automation, Data Processing |
 | 🗄️ SQL Projects | Queries, Joins, Database Analysis |
 | 🤖 Machine Learning | Regression, Classification, Clustering |
-| 🧠 Generative AI | LLMs, RAG, AI Chatbots, AI Agents |
+| 🧠 Generative AI | LLMs, RAG, AI Chatbots |
 | 📈 Power BI | Interactive Business Dashboards |
 
 🔗 **[Explore My GitHub Repositories](https://github.com/AkshayGujare04?tab=repositories)**
